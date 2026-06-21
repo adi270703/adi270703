@@ -59,15 +59,6 @@ IoT-based monitoring system combining Python and hardware sensors for real-time 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adi270703&show_icons=true&theme=default&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=adi270703&hide_border=true" width="48%" />
-</p>
-
----
-
 ### 📫 Connect with me
 
 - 💼 LinkedIn: [linkedin.com/in/itsadityasharma](https://www.linkedin.com/in/itsadityasharma)
